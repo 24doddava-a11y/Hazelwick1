@@ -1,9 +1,5 @@
-row = 1
 r = int(input("Enter the number of rows the triangle should be: "))
-while row <= r:
-    col = 1
-    while col <= 3:
+for row in range(1, r + 1):
+    for col in range(row):
         print("*",end=" ")
-        col += 1
     print()
-    row += 1
