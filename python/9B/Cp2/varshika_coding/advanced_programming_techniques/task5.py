@@ -1,8 +1,8 @@
 shopping = ["milk","bread","baked beans","bananas","butter","battleships"]
-item = len(input("Enter a item: "))
-if shopping[item] != shopping:
-    print("your item is not on the list")
-if shopping[item] == shopping:
+item = input("Enter an item: ")
+if item in shopping:
     print("your item is on the list")
+else:
+    print("your item is not on the list")
 
 # not FINISHED!
