@@ -12,7 +12,7 @@ if choice == "FIGHT":
         print("You hit for", damage)
         hit = random.randint(1, 4)
         hp = hp - hit
-        print("The monster hits you for", hit)
+        print("The skeleton hits you for", hit)
         choice2 = input("Fight or Spare... ").upper()
         if choice2 == "SPARE":
             print("The Skeleton forgives you and warns others.")
